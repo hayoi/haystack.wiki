@@ -8,4 +8,4 @@ Haystack is an AS/Intellij IDEA plugin to rapid construct a Flutter app architec
   - Generate CustomScrollView widgets with FixedExtentLit, Grid, BoxAdapter as you wish.
 
 ## Example
-1. [Create first app]()
+1. [Create first app](https://github.com/hayoi/haystack/wiki/Create-First-App)
